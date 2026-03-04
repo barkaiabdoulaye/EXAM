@@ -1,0 +1,55 @@
+// NAME: HABINEZA EMMANUEL| Reg No: 25/30805 | ROLE: 1 - Product Planner & Flow Controller
+
+===========================================================
+MUSANZE SERVICE DESK - PRODUCT DOCUMENTATION
+===========================================================
+
+1. REAL USER
+-----------
+Primary User: Musanze Service Desk Operator
+- Government employee working at the district office
+- Responsible for registering citizen service requests
+- Needs simple, fast interface for daily tasks
+
+Secondary User: District Supervisor
+- Monitors service delivery performance
+- Reviews service records and statistics
+
+2. PROBLEM BEING SOLVED
+---------------------
+Current Situation:
+- No digital system for tracking service requests
+- Manual paperwork leads to data loss
+- Difficult to calculate service fees
+- No record of completed services
+
+Solution:
+- Digital service desk for instant request registration
+- Automatic calculation of service fees
+- Permanent storage of all service records
+- Quick access to request history
+
+3. FIELDS USED BY THE SYSTEM
+--------------------------
+| Field Name | Description | Data Type | Example |
+|------------|-------------|-----------|---------|
+| client | Citizen full name | Text | "Muhizi Emmanuel" |
+| service | Type of service requested | Text (Dropdown) | "Birth Certificate" |
+| quantity | Number of copies/items | Number | 2 |
+| price | Unit price in RWF | Decimal | 1500 |
+| total | Total amount (quantity × price) | Decimal | 3000 |
+
+4. EXPECTED SCREEN OUTPUTS
+------------------------
+a) Live Total Preview:
+   - Real-time calculation as user types
+   - Display: "Total: 3,000 RWF"
+
+b) Success Message:
+   - After saving: "✓ Service request saved successfully!"
+   - Green background notification
+
+c) Records Table:
+   - Shows recent entries
+   - Columns: Client | Service | Qty | Price | Total
+   - Sorted by most recent first
